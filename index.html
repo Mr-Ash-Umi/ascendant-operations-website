@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ascendant Operating Partners</title>
+<meta name="description" content="Ascendant builds and runs lead generation, intake, and referral operations for personal injury firms, and supports investors before and after an acquisition.">
+<link rel="canonical" href="https://ascendantoperations.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ascendantoperations.com/">
+<meta property="og:title" content="Ascendant Operating Partners">
+<meta property="og:description" content="The operating side of plaintiff law. Lead generation, intake, referrals, and acquisition support for personal injury firms and their investors.">
+<meta property="og:image" content="https://ascendantoperations.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  color-scheme: light;
+  --navy: #13213a;
+  --navy-line: #35435e;
+  --cream: #f7f4ec;
+  --sand: #ebe4d4;
+  --line: #d8d0be;
+  --brass: #c9a66b;
+  --bronze: #855a24;
+  --muted: #46506a;
+  --on-navy: #d5d9e2;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--navy); font: 17px/1.6 Archivo, "Helvetica Neue", Arial, sans-serif; overflow-x: clip; }
+h1, h2, h3, h4, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3, h4 { line-height: 1.1; text-wrap: balance; }
+h1 { font-size: clamp(42px, 6vw, 76px); line-height: 1; letter-spacing: -0.025em; }
+h2 { font-size: clamp(32px, 4vw, 48px); letter-spacing: -0.02em; }
+h3, h4 { font-size: 23px; letter-spacing: -0.01em; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-inline: clamp(20px, 4vw, 40px); }
+.dark { background: var(--navy); color: var(--cream); }
+.dark p { color: var(--on-navy); }
+.band { padding-block: clamp(64px, 9vw, 112px); }
+.lede { font-size: 20px; line-height: 1.5; max-width: 40em; }
+.button { display: inline-flex; align-items: center; min-height: 52px; padding: 12px 24px; border-radius: 3px; background: var(--brass); color: var(--navy); font-weight: 600; text-decoration: none; }
+.button:hover { background: #dcbd87; }
+.textlink { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; text-underline-offset: 5px; text-decoration-color: var(--brass); text-decoration-thickness: 2px; }
+
+/* Header */
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; padding-block: 18px; }
+.brand { display: flex; align-items: center; gap: 12px; min-height: 44px; text-decoration: none; font-size: 19px; font-weight: 700; line-height: 1.1; }
+.brand span span { font-weight: 500; color: var(--brass); }
+.brand svg { flex: none; }
+nav { display: flex; flex-wrap: wrap; gap: 0 28px; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; text-decoration: none; color: var(--on-navy); }
+nav a:hover { color: var(--brass); }
+
+/* Hero */
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(32px, 5vw, 72px); align-items: end; }
+.hero-copy { display: grid; gap: 26px; padding-block: clamp(48px, 8vw, 104px) clamp(56px, 8vw, 104px); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 6px; }
+.bars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(8px, 1.4vw, 18px); align-items: end; height: clamp(300px, 42vw, 560px); }
+.bars li { height: var(--h); }
+.bars a { display: block; height: 100%; padding: 14px 6px 14px 14px; background: var(--cream); color: var(--navy); font-size: clamp(14px, 1.35vw, 18px); font-weight: 600; line-height: 1.2; text-decoration: none; transition: background 0.15s; }
+.bars a:hover { background: var(--brass); }
+.bars li:last-child { position: relative; }
+.bars li:last-child::before { content: ""; position: absolute; inset: -34px 0 auto; height: 22px; background: var(--brass); }
+
+/* Results */
+.results { background: var(--brass); }
+.results .wrap { padding-block: 48px; }
+.results h2 { margin-bottom: 28px; font-size: 21px; letter-spacing: 0; }
+.results dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px clamp(24px, 4vw, 56px); }
+.results dl div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 6px; }
+.results dd { font-size: clamp(36px, 4.4vw, 56px); font-weight: 700; line-height: 1; letter-spacing: -0.025em; }
+.results dt { max-width: 26em; line-height: 1.45; }
+
+/* Services */
+.intro { display: grid; gap: 18px; max-width: 760px; margin-bottom: clamp(40px, 5vw, 64px); }
+.service { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 24px clamp(24px, 5vw, 72px); padding-block: clamp(36px, 4vw, 52px); border-top: 1px solid var(--line); scroll-margin-top: 12px; }
+.service > h3, .service > .item h3 { font-size: clamp(27px, 2.8vw, 34px); }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px clamp(24px, 4vw, 56px); }
+.item { display: grid; gap: 12px; align-content: start; }
+.item p, .item li { color: var(--muted); }
+.item li { padding-block: 7px; border-top: 1px solid var(--line); font-size: 16px; line-height: 1.45; }
+.item .figure { margin-top: 10px; color: var(--bronze); font-size: clamp(30px, 3vw, 38px); font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; }
+.item ul { margin-top: 6px; }
+.dark .item p, .dark .item li { color: var(--on-navy); }
+.dark .item li { border-color: var(--navy-line); }
+
+
+/* Approach */
+.phases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; gap: clamp(8px, 1.4vw, 18px); }
+.phases li { display: grid; align-content: start; gap: 12px; padding: 28px; background: var(--sand); min-height: var(--h); }
+
+/* Measurement */
+.chain { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.chain li { position: relative; padding: 30px 16px 0 0; font-weight: 600; line-height: 1.3; }
+.chain li::before { content: ""; position: absolute; top: 7px; left: 0; right: 0; height: 2px; background: var(--navy); }
+.chain li:last-child::before { display: none; }
+.chain li::after { content: ""; position: absolute; top: 0; left: 0; width: 16px; height: 16px; background: var(--bronze); }
+.sand { background: var(--sand); }
+
+/* About */
+.about { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 28px clamp(24px, 5vw, 72px); }
+.about div { display: grid; gap: 20px; max-width: 42em; font-size: 19px; }
+
+/* Contact and footer */
+.contact .wrap { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 36px; }
+.contact .copy { display: grid; gap: 18px; flex: 1 1 440px; max-width: 680px; }
+.contact .ways { display: grid; gap: 8px; justify-items: start; }
+footer { border-top: 1px solid var(--navy-line); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-block: 26px; font-size: 15px; }
+
+@media (max-width: 860px) {
+  .hero .wrap, .service, .about { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap { gap: 40px; }
+  .hero-copy { padding-block: 40px 16px; }
+  .bars { height: 280px; }
+  .results dl { grid-template-columns: minmax(0, 1fr); }
+  .phases { grid-template-columns: minmax(0, 1fr); }
+  .phases li { min-height: 0; }
+  .chain { grid-template-columns: minmax(0, 1fr); }
+  .chain li { padding: 0 0 26px 34px; }
+  .chain li::before { top: 0; bottom: 0; left: 7px; right: auto; width: 2px; height: auto; }
+}
+@media (max-width: 600px) {
+  nav { gap: 0 22px; }
+  nav a:last-child { display: none; }
+  .pair { grid-template-columns: minmax(0, 1fr); }
+  .bars { gap: 6px; }
+  .bars a { padding: 10px 4px 10px 8px; font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .bars a { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="dark" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg width="34" height="34" viewBox="0 0 80 82" aria-hidden="true"><g fill="#F7F4EC"><rect y="50" width="20" height="32"/><rect x="30" y="30" width="20" height="52"/><rect x="60" y="16" width="20" height="66"/></g><rect x="60" width="20" height="9" fill="#C9A66B"/></svg>
+      <span>Ascendant <span>Operating Partners</span></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#investors">Investors</a>
+      <a href="#approach">Approach</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero dark">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>The operating side of plaintiff law.</h1>
+      <p class="lede">We’re experienced operators who know how to grow an injury firm from 10 attorneys to 100 to 1,000. We build the levers that drive client acquisition, conversion, and retention, move cases faster, and maximize settlement value.</p>
+      <div class="actions">
+        <a class="button" href="https://calendly.com/asher-meister-aldama/30min">Book a 30-minute call</a>
+        <a class="textlink" href="#services">See what we do</a>
+      </div>
+    </div>
+    <ul class="bars" aria-label="Services for firms">
+      <li style="--h: 34%"><a href="#leads">Leads</a></li>
+      <li style="--h: 52%"><a href="#intake">Intake</a></li>
+      <li style="--h: 70%"><a href="#referrals">Referrals</a></li>
+      <li style="--h: 88%"><a href="#growth">Growth</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="results">
+  <div class="wrap">
+    <h2>Operating experience before Ascendant</h2>
+    <dl>
+      <div><dt>Revenue operation managed at Morgan &amp; Morgan</dt><dd>$125M</dd></div>
+      <div><dt>Employees overseen at Morgan &amp; Morgan</dt><dd>200+</dd></div>
+      <div><dt>Employees at Brandon J. Broderick, New Jersey’s largest injury law firm. Managed its personal injury operations.</dt><dd>300+</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="intro">
+      <h2>From the first inquiry to the fee.</h2>
+      <p class="lede">Hire us for one function or several. We design it, staff it, and can run it with you.</p>
+    </div>
+
+    <article class="service" id="leads">
+      <h3>Lead generation and social media</h3>
+      <div class="pair">
+        <div class="item">
+          <h4>Lead generation</h4>
+          <p>Campaigns for the case types and markets you want, with partner call centers screening each inquiry. You decide which cases to sign.</p>
+        </div>
+        <div class="item">
+          <h4>Social media</h4>
+          <p>A custom presence built with a specialist partner, and lead management that follows each inquiry to a decision.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="service" id="intake">
+      <h3>Intake and conversion</h3>
+      <div class="pair">
+        <div class="item">
+          <h4>Call center</h4>
+          <p>Staffing matched to call volume and faster first contact, with your team or our partners’.</p>
+        </div>
+        <div class="item">
+          <h4>Case review</h4>
+          <p>One review and one decision, with commercial defendants flagged before the police report arrives.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="service" id="referrals">
+      <div class="item">
+        <h3>Referral operations</h3>
+        <p class="figure">$28M to $54M</p>
+        <p>Outbound referral revenue at Morgan &amp; Morgan over two years, led by Asher Meister-Aldama.</p>
+      </div>
+      <div class="pair">
+        <div class="item">
+          <h4>Outbound</h4>
+          <p>We recover fees you have already earned on referred cases, then build the routing, warm transfers, and partner reporting that keep them coming in.</p>
+        </div>
+        <div class="item">
+          <h4>Inbound</h4>
+          <p>A referral team hired, trained, and run like a sales team, with goals based on your average fee by case type.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="service" id="growth">
+      <div class="item">
+        <h3>Firm growth</h3>
+        <p>We evaluate your firm from first client contact through resolution, then fix what is costing you clients, time, or fees.</p>
+      </div>
+      <div class="pair">
+        <div class="item">
+          <h4>Client retention</h4>
+          <p>We find where clients drop off at every stage and fix the causes.</p>
+        </div>
+        <div class="item">
+          <h4>Velocity and triage</h4>
+          <p>Technology cuts waiting time, and your strongest people work your most valuable cases.</p>
+        </div>
+        <div class="item">
+          <h4>Goals and compensation</h4>
+          <p>Clear targets and incentive pay for every team, especially pre-litigation and litigation.</p>
+        </div>
+        <div class="item">
+          <h4>Growth and succession plans</h4>
+          <p>Three years of hires and milestones, whether you plan to keep the firm or sell it.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band dark" id="investors">
+  <div class="wrap">
+    <div class="intro">
+      <h2>For investors in personal injury firms.</h2>
+      <p class="lede">We help investors and management teams look beyond marketing. Intake conversion comes first, because without it marketing dollars go to waste. Client attrition is next: many firms lose 20% or more of their clients to a poor client experience.</p>
+    </div>
+    <div class="pair">
+      <div class="item">
+        <h3>Pre-acquisition diligence</h3>
+        <ul>
+          <li>Operational review across 12 categories</li>
+          <li>Scorecard for each key business function</li>
+          <li>Actionable SWOT analysis, backed by experience driving growth</li>
+          <li>Roadmap for value creation after you close</li>
+        </ul>
+      </div>
+      <div class="item">
+        <h3>Post-acquisition growth</h3>
+        <ul>
+          <li>Better lead acquisition and conversion, and lower attrition</li>
+          <li>Growth levers ranked by impact and speed</li>
+          <li>KPI scoreboard for the firm and the board</li>
+          <li>Fractional COO support while you hire</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="approach">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Fixed scopes, in phases.</h2>
+      <p class="lede">You know the price and the deliverable before each phase starts.</p>
+    </div>
+    <ol class="phases">
+      <li style="--h: 190px"><h3>Diagnose</h3><p>We review each key function and give you a roadmap.</p></li>
+      <li style="--h: 240px"><h3>Build</h3><p>We put in the systems, hiring profiles, training, and reporting.</p></li>
+      <li style="--h: 290px"><h3>Run</h3><p>Where it makes sense, we manage the team until you are ready to take it over.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band sand" id="philosophy">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Shared goals, measured at every handoff.</h2>
+      <p class="lede">Every team sees the same numbers and knows its role in them. We gamify the KPIs, with monetary and non-monetary incentives, because motivated employees treat your clients better.</p>
+    </div>
+    <ol class="chain">
+      <li>Inquiry received</li>
+      <li>First contact</li>
+      <li>Retainer signed</li>
+      <li>Case manager assigned</li>
+      <li>Demand sent or complaint filed</li>
+      <li>Case resolved</li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <h2>Asher Meister&#8209;Aldama, founder</h2>
+    <div>
+      <p>Asher built the outbound referral operation and ran the medical malpractice department at Morgan &amp; Morgan, then managed personal injury operations at Brandon J. Broderick.</p>
+      <p>Before plaintiff law, Asher worked in portfolio operations at Blackstone and helped scale Sprout Health Group, a private equity-backed behavioral health company, through its exit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band dark contact" id="contact">
+  <div class="wrap">
+    <div class="copy">
+      <h2>Start with a 30&#8209;minute call.</h2>
+      <p class="lede">Tell us what you want to fix or grow. We’ll tell you whether we can help.</p>
+    </div>
+    <div class="ways">
+      <a class="button" href="https://calendly.com/asher-meister-aldama/30min">Book a 30-minute call</a>
+      <a class="textlink" href="mailto:asher@ascendantoperations.com">asher@ascendantoperations.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <p>© 2026 Ascendant Operating Partners LLC, New York, NY</p>
+    <p>Ascendant is not a law firm and does not provide legal advice.</p>
+  </div>
+</footer>
+
+</body>
+</html>
