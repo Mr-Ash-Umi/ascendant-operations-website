@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ascendant Operating Partners</title>
-<meta name="description" content="Ascendant builds and runs lead generation, intake, and referral operations for personal injury firms, and supports investors before and after an acquisition.">
+<meta name="description" content="Ascendant improves how personal injury firms run, from first client contact through resolution: client retention, case velocity, triage, team goals, intake, and referrals. We also support investors before and after an acquisition.">
 <link rel="canonical" href="https://ascendantoperations.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ascendantoperations.com/">
 <meta property="og:title" content="Ascendant Operating Partners">
-<meta property="og:description" content="The operating side of plaintiff law. Lead generation, intake, referrals, and acquisition support for personal injury firms and their investors.">
+<meta property="og:description" content="The operating side of plaintiff law. Case operations, intake, referrals, and acquisition support for personal injury firms and their investors.">
 <meta property="og:image" content="https://ascendantoperations.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -83,6 +83,9 @@ nav a:hover { color: var(--brass); }
 .service { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 24px clamp(24px, 5vw, 72px); padding-block: clamp(36px, 4vw, 52px); border-top: 1px solid var(--line); scroll-margin-top: 12px; }
 .service > h3, .service > .item h3 { font-size: clamp(27px, 2.8vw, 34px); }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px clamp(24px, 4vw, 56px); }
+.functions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(32px, 4vw, 52px) clamp(24px, 4vw, 56px); }
+.functions li { display: grid; gap: 12px; align-content: start; padding-top: 22px; border-top: 2px solid var(--bronze); }
+.functions p { color: var(--muted); }
 .item { display: grid; gap: 12px; align-content: start; }
 .item p, .item li { color: var(--muted); }
 .item li { padding-block: 7px; border-top: 1px solid var(--line); font-size: 16px; line-height: 1.45; }
@@ -123,16 +126,20 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .results dl { grid-template-columns: minmax(0, 1fr); }
   .phases { grid-template-columns: minmax(0, 1fr); }
   .phases li { min-height: 0; }
+  .functions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .chain { grid-template-columns: minmax(0, 1fr); }
   .chain li { padding: 0 0 26px 34px; }
   .chain li::before { top: 0; bottom: 0; left: 7px; right: auto; width: 2px; height: auto; }
 }
 @media (max-width: 600px) {
   nav { gap: 0 22px; }
-  nav a:last-child { display: none; }
-  .pair { grid-template-columns: minmax(0, 1fr); }
+  nav .wide { display: none; }
+  .pair, .functions { grid-template-columns: minmax(0, 1fr); }
   .bars { gap: 6px; }
   .bars a { padding: 10px 4px 10px 8px; font-size: 14px; }
+}
+@media (max-width: 359px) {
+  .bars a { padding: 10px 0 10px 4px; font-size: 11.5px; letter-spacing: -0.02em; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -149,11 +156,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <span>Ascendant <span>Operating Partners</span></span>
     </a>
     <nav aria-label="Main">
-      <a href="#services">Services</a>
+      <a href="#operations">Operations</a>
+      <a href="#growth">Growth</a>
       <a href="#investors">Investors</a>
-      <a href="#approach">Approach</a>
+      <a class="wide" href="#approach">Approach</a>
       <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a class="wide" href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -166,14 +174,14 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <p class="lede">We’re experienced operators who know how to grow an injury firm from 10 attorneys to 100 to 1,000. We build the levers that drive client acquisition, conversion, and retention, move cases faster, and maximize settlement value.</p>
       <div class="actions">
         <a class="button" href="https://calendly.com/asher-meister-aldama/30min">Book a 30-minute call</a>
-        <a class="textlink" href="#services">See what we do</a>
+        <a class="textlink" href="#operations">See what we do</a>
       </div>
     </div>
     <ul class="bars" aria-label="Services for firms">
       <li style="--h: 34%"><a href="#leads">Leads</a></li>
       <li style="--h: 52%"><a href="#intake">Intake</a></li>
       <li style="--h: 70%"><a href="#referrals">Referrals</a></li>
-      <li style="--h: 88%"><a href="#growth">Growth</a></li>
+      <li style="--h: 88%"><a href="#operations">Operations</a></li>
     </ul>
   </div>
 </section>
@@ -189,37 +197,57 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   </div>
 </section>
 
-<section class="band" id="services">
+<section class="band" id="operations">
   <div class="wrap">
     <div class="intro">
-      <h2>From the first inquiry to the fee.</h2>
-      <p class="lede">Hire us for one function or several. We design it, staff it, and can run it with you.</p>
+      <h2>Personal injury operations.</h2>
+      <p class="lede">We evaluate your firm from first client contact through resolution, then fix what is costing you clients, time, or fees.</p>
+    </div>
+    <ul class="functions">
+      <li><h3>Client retention</h3><p>We find where clients drop off, from the first call to resolution, and fix the causes.</p></li>
+      <li><h3>Case velocity</h3><p>We time each step to see where cases stall, then use technology to cut manual work and waiting.</p></li>
+      <li><h3>Case triage</h3><p>We sort cases by value and complexity, so your strongest people work your most valuable cases.</p></li>
+      <li><h3>Pre-litigation</h3><p>Clear goals for every role from signed retainer to demand, tracked where the whole team can see them.</p></li>
+      <li><h3>Litigation</h3><p>Goals for attorneys and staff from complaint to resolution, built around moving each case to its next step.</p></li>
+      <li><h3>Compensation and incentives</h3><p>Pay structures that reward the results each team is responsible for.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sand" id="philosophy">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Shared goals, measured at every handoff.</h2>
+      <p class="lede">Every team sees the same numbers and knows its role in them. We gamify the KPIs, with monetary and non-monetary incentives, because motivated employees treat your clients better.</p>
+    </div>
+    <ol class="chain">
+      <li>Inquiry received</li>
+      <li>First contact</li>
+      <li>Retainer signed</li>
+      <li>Case manager assigned</li>
+      <li>Demand sent or complaint filed</li>
+      <li>Case resolved</li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="growth">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Firm growth.</h2>
+      <p class="lede">Leads, intake, and referrals, with a plan for the hires that follow.</p>
     </div>
 
     <article class="service" id="leads">
-      <h3>Lead generation and social media</h3>
+      <h3>Leads and intake</h3>
       <div class="pair">
         <div class="item">
-          <h4>Lead generation</h4>
-          <p>Campaigns for the case types and markets you want, with partner call centers screening each inquiry. You decide which cases to sign.</p>
+          <h4>Lead generation and social media</h4>
+          <p>Campaigns for the case types and markets you want, a custom social presence, and partner call centers screening each inquiry. You decide which cases to sign.</p>
         </div>
-        <div class="item">
-          <h4>Social media</h4>
-          <p>A custom presence built with a specialist partner, and lead management that follows each inquiry to a decision.</p>
-        </div>
-      </div>
-    </article>
-
-    <article class="service" id="intake">
-      <h3>Intake and conversion</h3>
-      <div class="pair">
-        <div class="item">
-          <h4>Call center</h4>
-          <p>Staffing matched to call volume and faster first contact, with your team or our partners’.</p>
-        </div>
-        <div class="item">
-          <h4>Case review</h4>
-          <p>One review and one decision, with commercial defendants flagged before the police report arrives.</p>
+        <div class="item" id="intake">
+          <h4>Intake and conversion</h4>
+          <p>Staffing matched to call volume, faster first contact, and one case review with one decision. Commercial defendants are flagged before the police report arrives.</p>
         </div>
       </div>
     </article>
@@ -242,28 +270,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </div>
     </article>
 
-    <article class="service" id="growth">
+    <article class="service" id="plans">
+      <h3>Growth and succession plans</h3>
       <div class="item">
-        <h3>Firm growth</h3>
-        <p>We evaluate your firm from first client contact through resolution, then fix what is costing you clients, time, or fees.</p>
-      </div>
-      <div class="pair">
-        <div class="item">
-          <h4>Client retention</h4>
-          <p>We find where clients drop off at every stage and fix the causes.</p>
-        </div>
-        <div class="item">
-          <h4>Velocity and triage</h4>
-          <p>Technology cuts waiting time, and your strongest people work your most valuable cases.</p>
-        </div>
-        <div class="item">
-          <h4>Goals and compensation</h4>
-          <p>Clear targets and incentive pay for every team, especially pre-litigation and litigation.</p>
-        </div>
-        <div class="item">
-          <h4>Growth and succession plans</h4>
-          <p>Three years of hires and milestones, whether you plan to keep the firm or sell it.</p>
-        </div>
+        <p>Three years of hires and milestones, whether you plan to keep the firm or sell it.</p>
       </div>
     </article>
   </div>
@@ -302,29 +312,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <div class="wrap">
     <div class="intro">
       <h2>Fixed scopes, in phases.</h2>
-      <p class="lede">You know the price and the deliverable before each phase starts.</p>
+      <p class="lede">Hire us for one function or several. You know the price and the deliverable before each phase starts.</p>
     </div>
     <ol class="phases">
       <li style="--h: 190px"><h3>Diagnose</h3><p>We review each key function and give you a roadmap.</p></li>
       <li style="--h: 240px"><h3>Build</h3><p>We put in the systems, hiring profiles, training, and reporting.</p></li>
       <li style="--h: 290px"><h3>Run</h3><p>Where it makes sense, we manage the team until you are ready to take it over.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="band sand" id="philosophy">
-  <div class="wrap">
-    <div class="intro">
-      <h2>Shared goals, measured at every handoff.</h2>
-      <p class="lede">Every team sees the same numbers and knows its role in them. We gamify the KPIs, with monetary and non-monetary incentives, because motivated employees treat your clients better.</p>
-    </div>
-    <ol class="chain">
-      <li>Inquiry received</li>
-      <li>First contact</li>
-      <li>Retainer signed</li>
-      <li>Case manager assigned</li>
-      <li>Demand sent or complaint filed</li>
-      <li>Case resolved</li>
     </ol>
   </div>
 </section>
